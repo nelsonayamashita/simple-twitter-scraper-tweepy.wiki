@@ -36,7 +36,7 @@ num_runs = 6
 ```
 So, if num_tweets is equal to 2500 we will get a total of 15000 tweets in 90 minutes.
 
-_**tweet_max_id**_: optional, int - ID$-1$ of the oldest tweet to be analyzed. Since we can't specify the exact hour, minute and second of the first tweet to be scrapped you can try to get the ID of a tweet that occurred in that time and place it here, so you can scrap all tweets older than it. If this is used, ***date_until*** will be discarded. 
+_**tweet_max_id**_: optional, int - ID-1 of the oldest tweet to be analyzed. Since we can't specify the exact hour, minute and second of the first tweet to be scrapped you can try to get the ID of a tweet that occurred in that time and place it here, so you can scrap all tweets older than it. If this is used, ***date_until*** will be discarded. 
 ```python
 tweet_max_id = 1050118621198921728
 ```
