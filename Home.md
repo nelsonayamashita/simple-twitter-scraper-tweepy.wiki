@@ -69,6 +69,6 @@ You can read about the tweet object and its attributes in [this article](https:/
 
 **text**: str - Text of the tweet (including retweets).
 
-## Where are the CSV file saved?
+## Where is the CSV file saved?
 
 In your works space with the name YYYY-MM-DD_hhmmss_scraping_tweets.csv
