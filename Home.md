@@ -71,4 +71,4 @@ You can read about the tweet object and its attributes in [this article](https:/
 
 ## Where is the CSV file saved?
 
-In your works space with the name YYYY-MM-DD_hhmmss_scraping_tweets.csv
+In your work space with the name YYYY-MM-DD_hhmmss_scraping_tweets.csv
