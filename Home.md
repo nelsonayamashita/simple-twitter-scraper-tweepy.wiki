@@ -7,7 +7,7 @@ This code was based on the project of  [Griffin Leow](https://medium.com/@leowgr
 
 ## Creating a Twitter developer account and getting the access key
 
-Since we are using the Tweepy library we need to create a twitter developer account to so we can access Twitter's API. You can do that by clicking this [link](https://developer.twitter.com/en/apply-for-access)
+Since we are using the Tweepy library we need to create a twitter developer account so we can access Twitter's API. You can do that by clicking this [link](https://developer.twitter.com/en/apply-for-access)
 
 After that you'll need to create an app at the "apps" tab in your profile picture, so you can have access to the "keys and tokens" section, so you can get the necessary IDs. After that copy them in the consumer_key, consumer_secret, etc. variables. 
 
