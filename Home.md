@@ -1,7 +1,7 @@
-# How to use Simple Twitter Scrapper Tweepy and how it works
+# How to use Simple Twitter Scraper Tweepy and how it works
 
 ## About
-Simple Twitter Scrapper Tweepy is a small personal project that I made with the goal to better understand web scraping while studying Twitter's API. This version of the scrapper search for specific words, phrases or hashtags and gets a specified number of tweets older than a specified date.
+Simple Twitter Scraper Tweepy is a small personal project that I made with the goal to better understand web scraping while studying Twitter's API. This version of the scraper search for specific words, phrases or hashtags and gets a specified number of tweets older than a specified date.
 
 This code was based on the project of  [Griffin Leow](https://medium.com/@leowgriffin?source=follow_footer--------------------------follow_footer-) and his [article](https://medium.com/@leowgriffin/scraping-tweets-with-tweepy-python-59413046e788) .
 
@@ -13,7 +13,7 @@ After that you'll need to create an app at the "apps" tab in your profile pictur
 
 ## Function parameters
 
-_**search_words**_: str - words, phrases or hashtags that the scrapper will search for. Separated by "OR". Example: 
+_**search_words**_: str - words, phrases or hashtags that the scraper will search for. Separated by "OR". Example: 
 ```python
 search_words = '#landmark OR #photo OR python OR github is neat'
 ```
@@ -30,7 +30,7 @@ _**num_tweets**_: int - The numbers of tweets to be analyzed in a run. Remember 
 num_tweets = 2500
 ```
 
-_**num_runs**_ : int - The number of runs (calls) that the scrapper will perform. This allow us to get more than 2500 tweets in one call of the function.
+_**num_runs**_ : int - The number of runs (calls) that the scraper will perform. This allow us to get more than 2500 tweets in one call of the function.
 ```python
 num_runs = 6
 ```
